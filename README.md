@@ -1,42 +1,45 @@
-# Hola, soy Antonio 👋
+# Hi, I'm Antonio 👋
 
-**Técnico en electrónica en formación, con la ciberseguridad como siguiente paso.**
+**English** · [Español](README.es.md)
 
-Estudio el Grado Superior en Mantenimiento Electrónico y me dedico a montar cosas que funcionan: circuitos, microcontroladores y programas que conectan el software con el mundo físico. Aquí, en mis repositorios fijados, publico los proyectos que construyo, con su documentación, esquemas y los problemas que me he ido encontrando por el camino.
+**Electronics technician in training, working in cybersecurity on my own for several months.**
+
+I study a Higher Vocational Diploma in Electronic Maintenance in Málaga, Spain. I build circuits, microcontroller projects and software that connects to real hardware. I also run my own security lab and document what I practise there.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00878F?logo=arduino&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7)
-![Linux](https://img.shields.io/badge/Linux-aprendiendo-FCC624?logo=linux&logoColor=black)
+![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 
-## Sobre mí
+## Projects
 
-| | |
+| Project | What it is |
 |---|---|
-| 🎓 **Formación** | Grado Superior en Mantenimiento Electrónico (2.º curso) |
-| 📍 **Ubicación** | Málaga, España |
-| 🗣️ **Idiomas** | Español (nativo) · Inglés (B1) |
-| 🎯 **Objetivo** | Trabajar como técnico de electrónica y especializarme en ciberseguridad |
+| [multisim-mcp](https://github.com/antonionzdev/multisim-mcp) | MCP server that lets an AI assistant open, read and simulate NI Multisim circuits |
+| [mano-leds-arduino](https://github.com/antonionzdev/mano-leds-arduino) | LEDs controlled by hand, with computer vision in Python and an Arduino |
+| [ecualizador-sonido-arduino](https://github.com/antonionzdev/ecualizador-sonido-arduino) | Sound level meter on an LCD1602 display with an Arduino |
+| [juiceshop-idor-writeup](https://github.com/antonionzdev/juiceshop-idor-writeup) | Write-up of an access control flaw in OWASP Juice Shop, in a local lab (in Spanish) |
 
-## Qué sé hacer
+More projects, with photos and videos, on [my website](https://antonionzdev.github.io) (in Spanish).
 
-| Área | Tecnologías y práctica |
+## Skills
+
+| Area | Tools and practice |
 |---|---|
-| **Electrónica** | Montaje de circuitos en protoboard, cálculo de resistencias y corrientes con la ley de Ohm, lectura de hojas de datos |
-| **Microcontroladores** | Arduino (C++): entradas y salidas digitales, comunicación serie, control de servos |
-| **Programación** | Python: visión artificial con OpenCV y MediaPipe, comunicación serie con pyserial |
-| **Sistemas** | Linux, que estoy aprendiendo con la ciberseguridad en el horizonte |
-| **Proyectos propios** | Webs y comercio electrónico, y reventa de móviles |
+| **Electronics** | Breadboard prototyping, through-hole soldering, reading datasheets, simulation with Multisim and Proteus |
+| **Microcontrollers** | Arduino (C++) and ESP32: digital I/O, sensors, displays, I2C, serial communication, servos |
+| **Programming** | Python: OpenCV, MediaPipe, pyserial |
+| **Security** | Linux / Kali, nmap, Wireshark, OWASP Juice Shop, documented lab practice |
 
-## En qué estoy ahora
+## Now
 
-- 🔌 Terminando el Grado Superior de Mantenimiento Electrónico
-- 🐧 Aprendiendo **Linux** y los fundamentos de redes y seguridad
-- 🛡️ Preparando el salto a la **ciberseguridad**: iré publicando aquí lo que construya y aprenda por el camino
-- 🔧 Documentando cada proyecto de electrónica como si fuera a usarlo otra persona
+- 🎓 Second year of the diploma in Electronic Maintenance
+- 📚 Preparing for **Microsoft SC-900** and **AWS Certified Cloud Practitioner**
+- 🛡️ Practising in my own lab and writing up what I learn
 
-## Contacto
+## Contact
 
-Puedes escribirme a través de [GitHub](https://github.com/antonionzdev). Estoy abierto a prácticas, colaboraciones y oportunidades en electrónica y ciberseguridad.
+[LinkedIn](https://www.linkedin.com/in/antonio-navarro-zambrana/) · [Website](https://antonionzdev.github.io)
+
+I am open to internships, collaborations and job opportunities in electronics and cybersecurity. I speak Spanish (native) and English (B1).
